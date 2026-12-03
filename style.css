@@ -161,3 +161,6 @@ footer {
   font-family: var(--serif); font-style: italic; font-size: 1.04rem; color: var(--muted);
   border-left: 3px solid var(--accent); padding: 2px 0 2px 16px; margin: 4px 0 18px;
 }
+
+.expertise p { margin: 0 0 12px; }
+.expertise ul { margin-bottom: 12px; }
