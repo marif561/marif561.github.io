@@ -164,3 +164,6 @@ footer {
 
 .expertise p { margin: 0 0 12px; }
 .expertise ul { margin-bottom: 12px; }
+
+.bio .levels { padding-left: 1.1em; margin: 0 0 16px; }
+.bio .levels li { margin-bottom: 6px; }
