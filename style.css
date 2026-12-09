@@ -157,10 +157,6 @@ footer {
 .cv-embed { width: 100%; height: 85vh; min-height: 600px; border: 1px solid var(--line); border-radius: 6px; background: var(--code-bg); }
 @media (max-width: 640px) { .cv-embed { height: 70vh; min-height: 420px; } }
 
-.bio .thanks {
-  font-family: var(--serif); font-style: italic; font-size: 1.04rem; color: var(--muted);
-  border-left: 3px solid var(--accent); padding: 2px 0 2px 16px; margin: 4px 0 18px;
-}
 
 .expertise p { margin: 0 0 12px; }
 .expertise ul { margin-bottom: 12px; }
