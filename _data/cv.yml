@@ -1,0 +1,98 @@
+cv:
+  name: Muhammad Arif
+  label: Postdoctoral Associate, Yale University
+  email: arifmuhmmand@gmail.com
+  location: New Haven, CT, USA
+  summary: >
+    I work on natural language processing and the evaluation of language models, with a focus on clinical text,
+    mental health and multilingual data. This page is a short version of my CV. The full CV is available on request.
+
+  sections:
+    Experience:
+      - company: Yale School of Medicine, Yale University
+        position: Postdoctoral Associate
+        location: New Haven, CT
+        start_date: 2026-04
+        highlights:
+          - Machine learning and LLM methods for secure patient-clinician messages.
+          - Behavioral ontology, annotation guidelines and gold-standard data for longitudinal phenotyping.
+          - Contributing to NIH grant proposals in digital mental health and AI safety.
+          - Mentoring student research interns.
+
+      - company: Department of Computer Science, Colorado State University Pueblo
+        position: Adjunct Professor
+        location: Pueblo, CO
+        start_date: 2024-06
+        end_date: 2025-12
+        summary: Designed and taught six courses as sole instructor.
+        highlights:
+          - CIS 120 Introduction to Programming with Python
+          - CIS 150 Introduction to Computer Information Systems
+          - CIS 240 System Analysis and Design
+          - CIS 250 Introduction to Business Analytics
+          - CIS 289 Networking Concepts
+          - CIS 450/550 Advanced Data Analytics
+
+      - company: The Pennsylvania State University, Abington
+        position: Research Intern
+        location: Abington, PA
+        start_date: 2024-01
+        end_date: 2024-08
+        highlights:
+          - Deep learning and transfer learning for mental illness classification on social media text.
+
+      - company: University of Colorado, Colorado Springs
+        position: Research Scholar
+        location: Colorado Springs, CO
+        start_date: 2022-07
+        end_date: 2024-04
+        highlights:
+          - Adaptive machine learning for edge computing in IoT settings.
+
+    Education:
+      - institution: Centro de Investigación en Computación, Instituto Politécnico Nacional
+        location: Mexico City, Mexico
+        url: https://www.ipn.mx/
+        area: Computer Science
+        studyType: PhD
+        start_date: 2021
+        end_date: 2025
+        highlights:
+          - "Thesis: Analyzing Cognitive Information for Multi-Class and Cross-Lingual Fake News Detection Using Deep Learning."
+          - Advised by Prof. Alexander Gelbukh. Graduated with distinction.
+
+      - institution: State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University
+        location: Wuhan, China
+        area: Geographic Information Systems
+        studyType: Master of Engineering
+        start_date: 2018
+        end_date: 2020
+        highlights:
+          - "Thesis: Joint 2D-3D Feature for Indoor Semantic Segmentation of 3D Point Cloud."
+          - Advised by Prof. Xianwei Zheng.
+
+      - institution: Hazara University
+        location: Mansehra, Pakistan
+        area: Telecommunication
+        studyType: BSc
+        start_date: 2011
+        end_date: 2015
+
+    Awards:
+      - title: PhD with Distinction
+        date: 2025
+        awarder: Instituto Politécnico Nacional
+      - title: CONACYT Scholarship for doctoral studies
+        date: 2021
+        awarder: Government of Mexico
+      - title: Best Student Award
+        date: 2020
+        awarder: Wuhan University
+      - title: Chinese Government Scholarship (CSC)
+        date: 2018
+        awarder: China Scholarship Council
+
+    Service:
+      - bullet: Program Committee, AAAI-27 Undergraduate Consortium (2027)
+      - bullet: Program Committee, IEEE ICDM 2026 Workshop on Data Mining in Biomedical Informatics and Healthcare
+      - bullet: "Reviewer: EMNLP, ICASSP, IEEE ICMI, ICDCA, Computación y Sistemas, Frontiers in AI, Journal of Intelligent & Fuzzy Systems"

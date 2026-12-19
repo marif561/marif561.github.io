@@ -1,0 +1,57 @@
+# Colors for the venue badges shown next to each publication.
+"IberLEF":
+  color: "#0f6e5c"
+
+"Sci. Rep.":
+  color: "#1f4e8c"
+
+"Cogent":
+  color: "#1f4e8c"
+
+"ACLing":
+  color: "#0f6e5c"
+
+"Chapter":
+  color: "#7c3aed"
+
+"arXiv":
+  color: "#b31b1b"
+
+"CISS":
+  color: "#0f6e5c"
+
+"CyS":
+  color: "#1f4e8c"
+
+"PLoS ONE":
+  color: "#1f4e8c"
+
+"MICAI":
+  color: "#0f6e5c"
+
+"ICICT":
+  color: "#0f6e5c"
+
+"ICMI":
+  color: "#0f6e5c"
+
+"DravidianLangTech":
+  color: "#0f6e5c"
+
+"Preprint":
+  color: "#6b7280"
+
+"ISCAS":
+  color: "#0f6e5c"
+
+"CLEF":
+  color: "#0f6e5c"
+
+"EMA":
+  color: "#1f4e8c"
+
+"Remote Sens.":
+  color: "#1f4e8c"
+
+"SURJ":
+  color: "#1f4e8c"
