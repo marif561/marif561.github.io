@@ -35,3 +35,7 @@ My research is about how language models and agents find and use knowledge that 
 My background is in computational linguistics, and much of my work comes down to careful evaluation. I have built benchmarks and gold-standard datasets, written annotation guidelines, trained annotator teams, and spent a lot of time reading model outputs to understand how and why they fail. Most of this work is on clinical text, mental health and multilingual data, including Spanish.
 
 I am grateful to my supervisors and mentors for their guidance over the years. I am open to research collaborations and to faculty and research positions.
+
+<div style="max-width: 520px; margin: 1.5rem auto 0;">
+{% include figure.liquid loading="lazy" path="assets/img/capitol.jpg" class="img-fluid rounded z-depth-1" avoid_scaling=true zoomable=true alt="Muhammad Arif sitting on the steps of the US Capitol in Washington, DC" caption="Washington, DC" %}
+</div>
