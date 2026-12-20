@@ -1,5 +1,9 @@
 # Social and academic profiles, shown in this order on the about page.
 email: arifmuhmmand@gmail.com
+yale:
+  logo: https://marif561.github.io/assets/img/yale.png
+  title: Yale School of Medicine profile
+  url: https://medicine.yale.edu/profile/muhammad-arif/
 scholar_userid: NUbu-DoAAAAJ
 orcid_id: 0000-0001-6141-0204
 dblp_url: https://dblp.org/pid/67/3312-14.html
