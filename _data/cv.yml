@@ -49,7 +49,7 @@ cv:
         location: Mexico City, Mexico
         url: https://www.ipn.mx/
         area: Computer Science
-        studyType: PhD
+        studyType: Ph.D.
         start_date: 2021
         end_date: 2025
         highlights:
@@ -85,7 +85,7 @@ cv:
       - bullet: "2026 to present: mentoring student research interns at Yale"
 
     Awards:
-      - title: PhD with Distinction
+      - title: Ph.D. with Distinction
         date: 2025
         awarder: Instituto Politécnico Nacional
       - title: CONACYT Scholarship for doctoral studies
