@@ -37,6 +37,7 @@ My background is in computational linguistics, and much of my work comes down to
 I am grateful to my supervisors and mentors for their guidance over the years. I am open to research collaborations and to faculty and research positions.
 
 <style>
+  .abbr abbr.badge, .abbr abbr.badge a, .abbr abbr.badge div { color: #fff !important; }
   .cite-count { margin-top: 0.35rem; }
   .cite-count a {
     display: inline-block; font-size: 0.75rem; font-weight: 600; line-height: 1.6;

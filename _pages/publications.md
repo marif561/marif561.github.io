@@ -10,6 +10,7 @@ nav_order: 2
 <!-- _pages/publications.md -->
 
 <style>
+  .abbr abbr.badge, .abbr abbr.badge a, .abbr abbr.badge div { color: #fff !important; }
   .cite-count { margin-top: 0.35rem; }
   .cite-count a {
     display: inline-block; font-size: 0.75rem; font-weight: 600; line-height: 1.6;
