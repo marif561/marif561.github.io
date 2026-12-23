@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Courses I designed and taught, and student mentoring.
 nav: true
 nav_order: 3
