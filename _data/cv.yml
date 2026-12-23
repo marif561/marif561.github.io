@@ -72,6 +72,8 @@ cv:
         studyType: BSc
         start_date: 2011
         end_date: 2015
+        highlights:
+          - Supervised by Dr. Mazhar Islam.
 
     Teaching:
       - bullet: "Fall 2025: CIS 150 Introduction to Computer Information Systems, CSU Pueblo"

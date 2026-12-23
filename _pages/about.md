@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a postdoctoral associate at Yale University, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/) at the School of Medicine. I did my PhD at [Instituto Politécnico Nacional](https://www.ipn.mx/) in Mexico with Prof. [Alexander Gelbukh](http://www.gelbukh.com/), and my Master of Engineering at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/). Before Yale, I taught computer science courses at Colorado State University Pueblo.
+I am a postdoctoral associate at Yale University, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/) at the School of Medicine. I did my PhD at [Instituto Politécnico Nacional](https://www.ipn.mx/) in Mexico with Prof. [Alexander Gelbukh](http://www.gelbukh.com/), and my Master of Engineering at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/). I did my Bachelor of Science in Telecommunication at Hazara University under the supervision of [Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4). Before Yale, I taught computer science courses at Colorado State University Pueblo.
 
 My research is about how language models and agents find and use knowledge that comes from more than one source and changes over time. I want these systems to stay accurate and safe as what they know grows and goes out of date. I look at this in text and multimodal data, at three levels:
 
