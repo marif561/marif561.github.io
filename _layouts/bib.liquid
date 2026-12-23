@@ -280,7 +280,7 @@
     {% if cite_count and cite_count > 0 %}
       <div class="cite-count">
         <a
-          href="https://scholar.google.com/scholar?q={{ entry.title | remove: '{' | remove: '}' | url_encode }}"
+          href="https://scholar.google.com/scholar?q={{ entry.title | url_encode | remove: '%7B' | remove: '%7D' }}"
           title="Citation count from OpenAlex"
           >Cited by {{ cite_count }}</a
         >
