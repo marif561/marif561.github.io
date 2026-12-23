@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
+      - name: Refresh citation counts from OpenAlex
+        run: python3 bin/update_citations.py
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:

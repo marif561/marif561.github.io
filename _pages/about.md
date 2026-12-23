@@ -37,6 +37,14 @@ My background is in computational linguistics, and much of my work comes down to
 I am grateful to my supervisors and mentors for their guidance over the years. I am open to research collaborations and to faculty and research positions.
 
 <style>
+  .cite-count { margin-top: 0.35rem; }
+  .cite-count a {
+    display: inline-block; font-size: 0.75rem; font-weight: 600; line-height: 1.6;
+    padding: 0 0.55rem; border-radius: 0.3rem; background: #e8f0fe; color: #1a56b8;
+  }
+  .cite-count a:hover { background: #d2e3fc; text-decoration: none; }
+  html[data-theme="dark"] .cite-count a { background: #1e3352; color: #a8c7fa; }
+
   .photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
   .photo-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
   .photo-row figcaption, .photo-single figcaption { text-align: center; font-size: 0.9rem; }

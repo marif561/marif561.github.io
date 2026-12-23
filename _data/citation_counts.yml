@@ -1,0 +1,18 @@
+# Citation counts from OpenAlex. bin/update_citations.py refreshes this file on every build.
+updated: "2026-12-22"
+total: 248
+h_index: 7
+papers:
+  arif2024mental: 96
+  zamir2024covid: 50
+  arif2024hope: 24
+  tonja2022nmt: 18
+  ullah2024fida: 17
+  natha2024traffic: 7
+  arif2022checkthat: 7
+  tonja2022aggressive: 5
+  jamshidi2025pcg: 4
+  ullah2024spmv: 4
+  ullah2026ner: 3
+  irankhah2026ragflip: 2
+  arif2024fakeusers: 1

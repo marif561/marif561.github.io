@@ -24,14 +24,9 @@ cv:
         location: Pueblo, CO
         start_date: 2024-06
         end_date: 2025-12
-        summary: Designed and taught six courses as sole instructor.
         highlights:
-          - CIS 120 Introduction to Programming with Python
-          - CIS 150 Introduction to Computer Information Systems
-          - CIS 240 System Analysis and Design
-          - CIS 250 Introduction to Business Analytics
-          - CIS 289 Networking Concepts
-          - CIS 450/550 Advanced Data Analytics
+          - Designed and taught six undergraduate and graduate courses as the only instructor (see Teaching).
+          - Advised students on courses, careers and internships.
 
       - company: The Pennsylvania State University, Abington
         position: Research Intern
@@ -78,6 +73,15 @@ cv:
         start_date: 2011
         end_date: 2015
 
+    Teaching:
+      - bullet: "Fall 2025: CIS 150 Introduction to Computer Information Systems, CSU Pueblo"
+      - bullet: "Spring 2025: CIS 450/550 Advanced Data Analytics (undergraduate and graduate), CSU Pueblo"
+      - bullet: "Spring 2025: CIS 250 Introduction to Business Analytics, CSU Pueblo"
+      - bullet: "Spring 2025: CIS 120 Introduction to Programming with Python, CSU Pueblo"
+      - bullet: "Fall 2024: CIS 240 System Analysis and Design, CSU Pueblo"
+      - bullet: "Fall 2024: CIS 289 Networking Concepts, CSU Pueblo"
+      - bullet: "2026 to present: mentoring student research interns at Yale"
+
     Awards:
       - title: PhD with Distinction
         date: 2025
@@ -99,3 +103,13 @@ cv:
       - bullet: Program Committee, AAAI-27 Undergraduate Consortium (2027)
       - bullet: Program Committee, IEEE ICDM 2026 Workshop on Data Mining in Biomedical Informatics and Healthcare
       - bullet: "Reviewer: EMNLP, ICASSP, IEEE ICMI, ICDCA, Computación y Sistemas, Frontiers in AI, Journal of Intelligent & Fuzzy Systems"
+
+    Skills:
+      - label: Language models
+        details: Fine-tuning with LoRA, preference optimization, retrieval-augmented generation, LLM evaluation
+      - label: Machine learning
+        details: PyTorch, Hugging Face Transformers, multimodal models
+      - label: Data and annotation
+        details: Annotation guidelines, gold-standard datasets, inter-annotator agreement, error analysis
+      - label: Programming
+        details: Python
