@@ -6,6 +6,10 @@ yale:
   url: https://medicine.yale.edu/profile/muhammad-arif/
 scholar_userid: NUbu-DoAAAAJ
 orcid_id: 0000-0001-6141-0204
+webofscience:
+  logo: https://marif561.github.io/assets/img/webofscience.png
+  title: Web of Science
+  url: https://www.webofscience.com/wos/author/record/REZ-5620-2026
 dblp_url: https://dblp.org/pid/67/3312-14.html
 openreview:
   logo: https://openreview.net/favicon.ico
