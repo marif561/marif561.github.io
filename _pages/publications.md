@@ -22,7 +22,7 @@ nav_order: 2
 
 <p class="cite-summary">
   {{ site.data.citation_counts.total }} citations · h-index {{ site.data.citation_counts.h_index }}
-  <span style="opacity: 0.7;">(OpenAlex, updated {{ site.data.citation_counts.updated | date: "%B %Y" }}). See also
+  <span style="opacity: 0.7;">(Google Scholar and OpenAlex, updated {{ site.data.citation_counts.updated | date: "%B %Y" }}). See also
   <a href="https://scholar.google.com/citations?user=NUbu-DoAAAAJ">Google Scholar</a>.</span>
 </p>
 

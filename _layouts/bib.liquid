@@ -275,13 +275,13 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
-    {% comment %} Citation count from OpenAlex, refreshed by bin/update_citations.py {% endcomment %}
+    {% comment %} Citation count from OpenAlex and Google Scholar, refreshed by bin/update_citations.py {% endcomment %}
     {% assign cite_count = site.data.citation_counts.papers[entry.key] %}
     {% if cite_count and cite_count > 0 %}
       <div class="cite-count">
         <a
           href="https://scholar.google.com/scholar?q={{ entry.title | url_encode | remove: '%7B' | remove: '%7D' }}"
-          title="Citation count from OpenAlex"
+          title="Citation count"
           >Cited by {{ cite_count }}</a
         >
       </div>

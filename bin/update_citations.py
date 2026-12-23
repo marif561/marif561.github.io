@@ -15,6 +15,7 @@ AUTHOR = "A5004870431"  # OpenAlex author id (ORCID 0000-0001-6141-0204)
 ROOT = Path(__file__).resolve().parent.parent
 BIB = ROOT / "_bibliography" / "papers.bib"
 OUT = ROOT / "_data" / "citation_counts.yml"
+SCHOLAR = ROOT / "_data" / "scholar_counts.yml"
 
 
 def get(url):
@@ -37,6 +38,16 @@ def bib_entries():
             return f.group(1) if f else ""
 
         yield key, field("title").replace("\\&", "&"), field("doi").lower(), field("arxiv").lower()
+
+
+def scholar_counts():
+    counts = {}
+    if SCHOLAR.exists():
+        for line in SCHOLAR.read_text(encoding="utf-8").splitlines():
+            m = re.match(r"\s*([\w-]+)\s*:\s*(\d+)", line)
+            if m:
+                counts[m.group(1)] = int(m.group(2))
+    return counts
 
 
 def main():
@@ -62,15 +73,22 @@ def main():
         if n:
             counts[key] = n
 
+    # Google Scholar usually finds more citations; use its number where it is higher
+    total = author.get("cited_by_count", 0)
+    for key, n in scholar_counts().items():
+        if n > counts.get(key, 0):
+            total += n - counts.get(key, 0)
+            counts[key] = n
+
     lines = [
-        "# Citation counts from OpenAlex. bin/update_citations.py refreshes this file on every build.",
+        "# Citation counts from OpenAlex and Google Scholar. bin/update_citations.py refreshes this file on every build.",
         f'updated: "{datetime.date.today().isoformat()}"',
-        f"total: {author.get('cited_by_count', 0)}",
+        f"total: {total}",
         f"h_index: {author.get('summary_stats', {}).get('h_index', 0)}",
         "papers:",
     ] + [f"  {k}: {v}" for k, v in sorted(counts.items(), key=lambda kv: -kv[1])]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Updated {len(counts)} papers, total {author.get('cited_by_count')}")
+    print(f"Updated {len(counts)} papers, total {total}")
     return 0
 
 
