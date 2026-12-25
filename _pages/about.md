@@ -29,13 +29,15 @@ latest_posts:
   Feel free to <a href="mailto:arifmuhmmand@gmail.com">email me</a>.
 </div>
 
-At [Yale University](https://www.yale.edu/), I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/) at the School of Medicine. I did my Ph.D. at [Instituto Politécnico Nacional](https://www.ipn.mx/) in Mexico with Prof. [Alexander Gelbukh](http://www.gelbukh.com/), and my Master of Engineering at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, [Wuhan University](https://en.whu.edu.cn/), with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/). I did my Bachelor of Science in Telecommunication at [Hazara University](https://hu.edu.pk/public/) under the supervision of [Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4). Before Yale, I taught computer science courses at [Colorado State University Pueblo](https://www.csupueblo.edu/).
+I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). My research is in natural language processing and the evaluation of language models. Most of it deals with clinical text, EHR data and radiology reports, and I also work on mental health, multilingual and multimodal data and on multi-agent systems.
 
-I work on natural language processing and the evaluation of language models, with a focus on clinical text, EHR data, radiology reports, multi-agent systems, multimodal data, mental health and multilingual data. My research is about how language models and agents find and use knowledge that comes from more than one source and changes over time. I want these systems to stay accurate and safe as what they know grows and goes out of date. I look at this in both text and multimodal data.
+The question I keep returning to is how language models and agents use knowledge that comes from several sources and changes over time, and how to keep them accurate and safe as that knowledge grows or goes out of date.
 
-My background is in computational linguistics, and much of my work comes down to careful evaluation. I have built benchmarks and gold-standard datasets, written annotation guidelines, trained annotator teams, and spent a lot of time reading model outputs to understand how and why they fail.
+Much of my work is evaluation. I have built benchmarks and gold-standard datasets, written annotation guidelines and trained annotators, and I read a lot of model output to understand where and why models fail. That habit comes from my training in computational linguistics.
 
-I am grateful to my supervisors and mentors for their guidance over the years. I am also happy to talk about research collaborations.
+I received my Ph.D. from [Instituto Politécnico Nacional](https://www.ipn.mx/) in Mexico, advised by Prof. [Alexander Gelbukh](http://www.gelbukh.com/). Before that, I earned a Master of Engineering at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, [Wuhan University](https://en.whu.edu.cn/), with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/), and a Bachelor of Science in Telecommunication at [Hazara University](https://hu.edu.pk/public/) under [Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4). Before joining Yale, I taught computer science at [Colorado State University Pueblo](https://www.csupueblo.edu/).
+
+I owe a great deal to the supervisors and mentors who guided me along the way, and I am always glad to hear from people interested in working together.
 
 <style>
   .abbr abbr.badge, .abbr abbr.badge a, .abbr abbr.badge div { color: #fff !important; }
