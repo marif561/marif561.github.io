@@ -47,9 +47,6 @@ I owe a great deal to the supervisors and mentors who guided me along the way, a
   .cite-count a:hover { background: #d2e3fc; text-decoration: none; }
   html[data-theme="dark"] .cite-count a { background: #1e3352; color: #a8c7fa; }
 
-  .photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-  .photo-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-  .photo-row figcaption, .photo-single figcaption { text-align: center; font-size: 0.9rem; }
   .open-to {
     margin: 0 0 1.25rem; padding: 0.75rem 1rem; border-left: 4px solid #00356b;
     background: #eef3fa; border-radius: 0.35rem; font-size: 1.05rem;
@@ -58,12 +55,3 @@ I owe a great deal to the supervisors and mentors who guided me along the way, a
   html[data-theme="dark"] .open-to { background: #1c2a3d; border-left-color: #7fa7d9; }
   html[data-theme="dark"] .open-to strong { color: #a8c7fa; }
 </style>
-
-<div class="photo-row">
-{% include figure.liquid loading="lazy" path="assets/img/codata_award.jpg" class="img-fluid rounded z-depth-1" avoid_scaling=true zoomable=true alt="Muhammad Arif receiving the Best Paper Award certificate at the CODATA 2019 conference in Beijing" caption="Best Paper Award, CODATA 2019, Beijing" %}
-{% include figure.liquid loading="lazy" path="assets/img/conference_selfie.jpg" class="img-fluid rounded z-depth-1" avoid_scaling=true zoomable=true alt="Muhammad Arif with two fellow participants at an event in 2020" caption="With fellow participants, 2020" %}
-</div>
-
-<div class="photo-single" style="max-width: 520px; margin: 1.5rem auto 0;">
-{% include figure.liquid loading="lazy" path="assets/img/capitol.jpg" class="img-fluid rounded z-depth-1" avoid_scaling=true zoomable=true alt="Muhammad Arif sitting on the steps of the US Capitol in Washington, DC" caption="Washington, DC" %}
-</div>
