@@ -29,7 +29,7 @@ latest_posts:
   Feel free to <a href="mailto:arifmuhmmand@gmail.com">email me</a>.
 </div>
 
-I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). My research is in natural language processing and the evaluation of language models. Most of it deals with clinical text, EHR data and radiology reports, and I also work on mental health, multilingual and multimodal data and on multi-agent systems.
+I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). My research is in natural language processing, with a focus on foundation models, frontier models and LLM evaluation. Most of it deals with clinical text, EHR data and radiology reports, and I also work on mental health, multilingual and multimodal data and on multi-agent systems.
 
 Much of my work is evaluation. I have built benchmarks and gold-standard datasets, written annotation guidelines and trained annotators, and I read a lot of model output to understand where and why models fail. That habit comes from my training in computational linguistics.
 
