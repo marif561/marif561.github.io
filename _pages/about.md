@@ -29,9 +29,7 @@ latest_posts:
   Feel free to <a href="mailto:arifmuhmmand@gmail.com">email me</a>.
 </div>
 
-I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). My research is in natural language processing, with a focus on foundation models, frontier models and LLM evaluation. Most of it deals with clinical text, EHR data and radiology reports, and I also work on mental health, multilingual and multimodal data and on multi-agent systems.
-
-Much of my work is evaluation. I have built benchmarks and gold-standard datasets, written annotation guidelines and trained annotators, and I read a lot of model output to understand where and why models fail. That habit comes from my training in computational linguistics.
+I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, where I work with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). My research interests lie at the intersection of NLP, computer vision and clinical healthcare, with a focus on foundation models, frontier models and LLM evaluation. Most of it deals with clinical text, EHR data and radiology reports, and I also work on mental health, multilingual and multimodal data and on multi-agent systems.
 
 I received my Ph.D. from [Instituto Politécnico Nacional](https://www.ipn.mx/) in Mexico, advised by Prof. [Alexander Gelbukh](http://www.gelbukh.com/). Before that, I earned a Master of Engineering at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, [Wuhan University](https://en.whu.edu.cn/), with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/), and a Bachelor of Science in Telecommunication at [Hazara University](https://hu.edu.pk/public/) under [Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4). Before joining Yale, I taught computer science at [Colorado State University Pueblo](https://www.csupueblo.edu/).
 
