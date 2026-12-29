@@ -33,7 +33,7 @@ I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) S
 
 I received my Ph.D. from [Instituto Politécnico Nacional](https://www.ipn.mx/), advised by Prof. [Alexander Gelbukh](http://www.gelbukh.com/). Before that, I earned a Master of Engineering at [LIESMARS](https://scholars.whu.edu.cn/en/organisations/state-key-laboratory-of-information-engineering-in-surveying-mapp/), [Wuhan University](https://en.whu.edu.cn/), with Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/), and a Bachelor of Science in Telecommunication at [Hazara University](https://hu.edu.pk/public/) under [Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4). Before joining Yale, I taught computer science at [Colorado State University Pueblo](https://www.csupueblo.edu/).
 
-I owe a great deal to the supervisors and mentors who guided me along the way, and I am always glad to hear from people interested in working together.
+I am grateful to the supervisors and mentors who have guided me along the way. I am always happy to hear from anyone interested in working together.
 
 <style>
   .abbr abbr.badge, .abbr abbr.badge a, .abbr abbr.badge div { color: #fff !important; }
