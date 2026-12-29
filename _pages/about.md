@@ -8,9 +8,6 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>New Haven, CT, USA</p>
-    <p><a href="mailto:arifmuhmmand@gmail.com">arifmuhmmand@gmail.com</a></p>
 
 selected_papers: true
 social: true
