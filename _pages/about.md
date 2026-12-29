@@ -31,7 +31,7 @@ latest_posts:
 
 I am a postdoctoral researcher at the [Yale University](https://www.yale.edu/) School of Medicine, working with [Dr. Samah Fodeh-Jarad](https://medicine.yale.edu/profile/samah-fodeh/). I work at the intersection of clinical NLP, explainable AI and medical imaging, building AI that clinicians can rely on.
 
-I evaluate how foundation and frontier models handle clinical text such as EHR notes and radiology reports, and I develop fair, explainable multimodal models that combine EMR data, clinical notes and medical images. I also work on mental health AI, social media mining and computational linguistics, including multilingual corpora and multi-agentic AI systems.
+I test how well foundation and frontier models understand clinical text such as EHR notes and radiology reports, and I develop fair, explainable multimodal models that combine EMR data, clinical notes and medical images. I also work on mental health AI, social media mining and computational linguistics, including multilingual corpora and multi-agentic AI systems.
 
 I hold a Ph.D. from [Instituto Politécnico Nacional](https://www.ipn.mx/) (advisor: Prof. [Alexander Gelbukh](http://www.gelbukh.com/)), an M.Eng. from [LIESMARS](https://scholars.whu.edu.cn/en/organisations/state-key-laboratory-of-information-engineering-in-surveying-mapp/), [Wuhan University](https://en.whu.edu.cn/) (Prof. [Xianwei Zheng](https://scholars.whu.edu.cn/en/persons/xianwei-zheng/)), and a B.Sc. in Telecommunication from [Hazara University](https://hu.edu.pk/public/) ([Dr. Mazhar Islam](https://www.researchgate.net/profile/Mazhar-Islam-4)). Before Yale, I taught computer science at [Colorado State University Pueblo](https://www.csupueblo.edu/).
 
